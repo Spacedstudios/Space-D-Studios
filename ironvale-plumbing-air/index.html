@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self' mailto:; script-src 'self' https://js.stripe.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' https://checkout.stripe.com https://buy.stripe.com; frame-src https://js.stripe.com https://checkout.stripe.com https://buy.stripe.com; manifest-src 'self'; upgrade-insecure-requests" http-equiv="Content-Security-Policy"/><meta content="strict-origin-when-cross-origin" name="referrer"/>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Ironvale Plumbing &amp; Air · Knoxville Plumbing, Heating &amp; Cooling (Demo)</title>
+<meta content="Demo website by Space D: 24/7 plumbing, heating and air conditioning for the Knoxville area." name="description"/>
+<link href="fonts.css" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<link href="polish.css" rel="stylesheet"/>
+<noscript><style id="security-no-js">*,*::before,*::after{transition:none!important;animation:none!important}</style></noscript><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%279%27 fill=%27%230f1113%27/%3E%3Cpath d=%27M20 5v24M12 16v9M28 16v9M12 29h16%27 stroke=%27%23ff5a1f%27 stroke-width=%274%27 fill=%27none%27/%3E%3C/svg%3E">
+<link href="../concept-review.css" rel="stylesheet"/>
+<link rel="stylesheet" href="../portfolio-frame.css"></head><body>
+<aside class="studio-demo-note" aria-label="Space D portfolio concept"><span>Space D portfolio concept</span><a href="../work/">Portfolio</a></aside>
+<div class="alert"><div class="t" id="tick"><span>24/7 emergency service: nights, weekends &amp; holidays</span><span>Upfront pricing before any work begins</span><span>No-heat &amp; no-cool calls prioritized</span><span>Licensed, bonded &amp; insured</span><span>Serving Knoxville, Farragut, Maryville, Oak Ridge &amp; Powell</span></div></div>
+<header class="nav" id="nav"><div class="wrap nav-in">
+<a class="logo" href="#top"><svg viewbox="0 0 48 48"><path d="M24 3 L43 14 V34 L24 45 L5 34 V14Z" fill="#ff5a1f"></path><path d="M24 10 L37 17.5 V30.5 L24 38 L11 30.5 V17.5Z" fill="#0f1113"></path><path d="M18 31 V22 a6 6 0 0 1 12 0 v9" fill="none" stroke="#ffc21a" stroke-linecap="square" stroke-width="3.4"></path><path d="M15 31h18" stroke="#fff" stroke-width="3"></path></svg><span>Ironvale<small>Plumbing &amp; Air</small></span></a>
+<nav class="links"><a href="#services">Services</a><a href="#diagnose">Diagnose</a><a href="#plans">Comfort Club</a><a href="#area">Service Area</a><a href="#faq">FAQ</a></nav>
+<a class="callnow" href="tel:8655550199"><i>☎</i><span><small>24/7 Dispatch</small><b>(865) 555-0199</b></span></a>
+<button aria-label="Menu" class="burger" id="burger"><span></span></button>
+</div></header>
+<div class="mnav" id="mnav"><a href="#services">Services</a><a href="#diagnose">Diagnose</a><a href="#plans">Comfort Club</a><a href="#area">Book</a><a href="#faq">FAQ</a><a href="tel:8655550199" style="color:#ff5a1f">Call (865) 555-0199</a></div>
+<section class="hero" id="top">
+<div class="hero-bg" id="heroBg"></div>
+<div class="wrap">
+<div>
+<span class="live"><i></i> <span id="techs">4</span> technicians available now</span>
+<h1><span class="ln"><span>No heat?</span></span><span class="ln"><span class="o">No water?</span></span><span class="ln"><span class="s">No problem.</span></span></h1>
+<p class="lead">Knoxville's around-the-clock plumbing, heating &amp; cooling crew. Real people answer, trucks roll fast, and you get the price before we pick up a wrench.</p>
+<div class="ctas"><a class="btn btn-o" href="#area">Book a technician →</a><a class="btn btn-l" href="#diagnose">What's wrong? Diagnose it</a></div>
+<div class="trust"><span><b>Licensed</b> &amp; insured</span><span><b>Upfront</b> flat-rate pricing</span><span><b>Same-day</b> service</span></div>
+</div>
+<form class="dispatch rv" style="--d:.3s">
+<h3>Request dispatch</h3><p>Tell us what's going on. We'll call back with an arrival window.</p>
+<div class="eta"><span>Estimated arrival<br/>in your area</span><b id="eta">58 min</b></div>
+<div class="chipset" id="dchips"><button class="on" type="button">🔥 No heat</button><button type="button">❄️ No A/C</button><button type="button">💧 Leak / burst</button><button type="button">🚽 Clog / drain</button></div>
+<input id="dzip" inputmode="numeric" maxlength="5" placeholder="ZIP code"/><input maxlength="254" placeholder="Phone number"/>
+<button class="btn btn-o" id="dgo" type="button">Send my request</button>
+<p id="dmsg" style="margin:12px 0 0;font-size:.85rem;color:#69727c">Demo form · nothing is sent</p>
+</form>
+</div>
+</section>
+<div class="hazard"></div>
+<section class="wrap">
+<div class="stats">
+<div class="stat rv"><b data-n="24"><em>0</em></b><b style="color:var(--org)">/7</b><span>Live dispatch, every day</span></div>
+<div class="stat rv" style="--d:.1s"><b data-n="60" data-s="min">0</b><span>Typical arrival target</span></div>
+<div class="stat rv" style="--d:.2s"><b data-n="12" data-s="+">0</b><span>Trucks stocked with parts</span></div>
+<div class="stat rv" style="--d:.3s"><b data-n="100" data-s="%">0</b><span>Upfront pricing, no surprises</span></div>
+</div>
+<div class="note">Sample figures · demo content</div>
+</section>
+<section class="sec" id="services"><div class="wrap">
+<div class="svhead"><div><span class="kick rv">What we fix</span><h2 class="rv">Pipes. Heat. Air.<br/><span class="o">Done right.</span></h2></div><p class="rv">From a dripping faucet to a full HVAC replacement, one call covers it. Every tech is background-checked, drug-tested and trained in-house.</p></div>
+<div class="svgrid">
+<a class="sv rv" href="#area"><span class="num">01</span><svg viewbox="0 0 48 48"><path d="M8 18h14v-6h8v6h10v8H30v14h-8V26H8z"></path><path d="M34 34c0 3 2 5 2 7a2 2 0 0 1-4 0c0-2 2-4 2-7z"></path></svg><h3>Emergency Plumbing</h3><p>Burst pipes, major leaks and sewer backups handled any hour, with water shut-off and cleanup coordination.</p><span class="more">Available 24/7 →</span></a>
+<a class="sv rv" href="#area" style="--d:.08s"><span class="num">02</span><svg viewbox="0 0 48 48"><path d="M24 6c6 8 12 13 12 21a12 12 0 0 1-24 0c0-8 6-13 12-21z"></path><path d="M24 22c3 4 5 6 5 9a5 5 0 0 1-10 0c0-3 2-5 5-9z"></path></svg><h3>Heating &amp; Furnaces</h3><p>Furnace, heat pump and boiler repair, tune-ups and high-efficiency replacements. We'll get your heat back on tonight.</p><span class="more">Book heating service →</span></a>
+<a class="sv rv" href="#area" style="--d:.16s"><span class="num">03</span><svg viewbox="0 0 48 48"><path d="M24 4v40M7 14l34 20M7 34l34-20"></path><path d="M19 7l5 4 5-4M19 41l5-4 5 4"></path></svg><h3>Air Conditioning</h3><p>A/C diagnostics, refrigerant and capacitor repair, ductless mini-splits and full system installs sized to your home.</p><span class="more">Book cooling service →</span></a>
+<a class="sv rv" href="#area"><span class="num">04</span><svg viewbox="0 0 48 48"><rect height="34" rx="3" width="24" x="12" y="8"></rect><path d="M18 16h12M24 24v10M20 30l4 4 4-4"></path></svg><h3>Water Heaters</h3><p>Tank and tankless repair and installation, usually same day, with haul-away of your old unit included.</p><span class="more">Hot water today →</span></a>
+<a class="sv rv" href="#area" style="--d:.08s"><span class="num">05</span><svg viewbox="0 0 48 48"><circle cx="24" cy="24" r="16"></circle><path d="M24 8v8M24 32v8M8 24h8M32 24h8"></path><circle cx="24" cy="24" r="4"></circle></svg><h3>Drains &amp; Sewer</h3><p>Hydro-jetting, camera inspection, root removal and trenchless line repair without tearing up your yard.</p><span class="more">Clear it now →</span></a>
+<a class="sv rv" href="#area" style="--d:.16s"><span class="num">06</span><svg viewbox="0 0 48 48"><path d="M6 20h36M6 28h36"></path><path d="M14 12c0 4-4 4-4 8M24 12c0 4-4 4-4 8M34 12c0 4-4 4-4 8"></path><rect height="8" rx="2" width="36" x="6" y="32"></rect></svg><h3>Indoor Air Quality</h3><p>Whole-home filtration, UV purifiers, humidifiers and duct cleaning for cleaner air during East Tennessee pollen season.</p><span class="more">Breathe easier →</span></a>
+</div>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap split">
+<div class="imgstack rv"><div class="a"><img alt="Technician in hard hat" data-p=".08" src="assets/tech3.jpg"/></div><div class="b"><img alt="Technician brazing a line" data-p=".06" src="assets/welder.jpg"/></div><div class="badge">Same-day<small>Repairs on most calls</small></div></div>
+<div>
+<span class="kick rv">Why Ironvale</span>
+<h2 class="rv">The crew you'd <span class="o">hire twice.</span></h2>
+<ul class="checks">
+<li class="rv"><span><b>Price first, then work</b><span>You approve a flat-rate quote on the tablet before anything gets touched.</span></span></li>
+<li class="rv"><span><b>Clean-truck promise</b><span>Boot covers, drop cloths, and we leave your home cleaner than we found it.</span></span></li>
+<li class="rv"><span><b>Live tech tracking</b><span>Get a text with your technician's photo and a live arrival map.</span></span></li>
+<li class="rv"><span><b>Work that's guaranteed</b><span>Repairs backed in writing. If it fails, we come back free.</span></span></li>
+</ul>
+<a class="btn btn-o rv" href="#area">Schedule service →</a>
+</div>
+</div></section>
+<section class="sec diag" id="diagnose"><div class="wrap">
+<span class="kick rv">Interactive diagnosis</span>
+<h2 class="rv">What's going on <span class="o">at your place?</span></h2>
+<div class="dgrid">
+<div class="probs rv" id="probs"></div>
+<div class="result rv" id="result">
+<span class="kick" id="rk">Likely cause</span>
+<h3 id="rt">—</h3><p id="rd">—</p>
+<div class="meter"><i id="rm"></i></div><div class="mlab"><span>Can wait</span><span id="rl">Urgency</span><span>Call now</span></div>
+<div class="rrow"><div><small>Typical range</small><b id="rp">—</b></div><div><small>Time on site</small><b id="rh">—</b></div><div><small>Same-day?</small><b id="rs">—</b></div></div>
+<div class="diy" id="ry">—</div>
+<a class="btn btn-o" href="#area">Book this repair →</a>
+<p style="margin-top:12px;font-size:.8rem;color:#69727c">Sample pricing for demonstration only</p>
+</div>
+</div>
+</div></section>
+<section class="sec" id="plans"><div class="wrap">
+<div style="text-align:center"><span class="kick rv">Ironvale Comfort Club</span><h2 class="rv">Skip the breakdown.<br/><span class="o">Join the club.</span></h2><p class="rv" style="color:var(--mut);max-width:620px;margin:16px auto 0">Seasonal tune-ups, priority dispatch and member pricing on every repair. Cancel anytime.</p><div class="note rv">Sample pricing · demo content</div></div>
+<div class="plans">
+<div class="plan rv"><h3>Basic</h3><p style="color:var(--mut)">One system, peace of mind</p><div class="pr">$14<small> / MO</small></div><ul><li>1 annual HVAC tune-up</li><li>10% off repairs</li><li>Priority scheduling</li><li>No overtime fees</li></ul><a class="btn btn-l" href="#area">Choose Basic</a></div>
+<div class="plan hot rv" style="--d:.1s"><span class="tag">Most popular</span><h3>Total Home</h3><p style="color:var(--mut)">Heating, cooling &amp; plumbing</p><div class="pr">$24<small> / MO</small></div><ul><li>Spring A/C + fall furnace tune-up</li><li>Annual whole-home plumbing check</li><li>15% off all repairs</li><li>Front-of-line emergency dispatch</li><li>Water heater flush included</li></ul><a class="btn btn-o" href="#area">Choose Total Home</a></div>
+<div class="plan rv" style="--d:.2s"><h3>Landlord</h3><p style="color:var(--mut)">Rentals &amp; multi-unit</p><div class="pr">$19<small> / UNIT</small></div><ul><li>Tune-ups for every unit</li><li>Tenant-direct scheduling</li><li>Photo reports after each visit</li><li>Net-30 invoicing</li></ul><a class="btn btn-l" href="#area">Talk to us</a></div>
+</div>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap">
+<span class="kick rv">How it works</span><h2 class="rv">Four steps. <span class="o">Zero runaround.</span></h2>
+<div class="proc">
+<div class="pstep rv"><h3>Call or click</h3><p>A real dispatcher answers 24/7, or book online in under a minute.</p></div>
+<div class="pstep rv" style="--d:.1s"><h3>Track your tech</h3><p>Get a text with their photo, truck number and live ETA.</p></div>
+<div class="pstep rv" style="--d:.2s"><h3>Approve the price</h3><p>Flat-rate options on the tablet. You pick, nothing hidden.</p></div>
+<div class="pstep rv" style="--d:.3s"><h3>Fixed &amp; guaranteed</h3><p>We test, clean up and back the repair in writing.</p></div>
+</div>
+</div></section>
+<section class="sec" style="padding-top:0"><div class="wrap">
+<span class="kick rv">Reviews</span><h2 class="rv">Neighbors <span class="o">say it best.</span></h2><div class="note rv">Sample reviews · demo content</div>
+<div class="revs">
+<div class="rev rv"><div class="st">★★★★★</div><p>"Furnace quit at 11pm on the coldest night of January. Tech was there in under an hour and we had heat by midnight."</p><b>Rachel M.</b><small>Farragut (sample)</small></div>
+<div class="rev rv" style="--d:.1s"><div class="st">★★★★★</div><p>"They showed me three repair options with prices before starting. No pressure, no upsell. That's rare."</p><b>Derrick S.</b><small>North Knoxville (sample)</small></div>
+<div class="rev rv" style="--d:.2s"><div class="st">★★★★★</div><p>"Booties on, tarp down, cleaned up better than I'd have done myself. New water heater in two hours."</p><b>Angela W.</b><small>Maryville (sample)</small></div>
+</div>
+</div></section>
+<section class="sec" id="area" style="padding-top:0"><div class="wrap">
+<span class="kick rv">Service area &amp; booking</span><h2 class="rv" style="margin-bottom:46px">Pick a time. <span class="o">We'll be there.</span></h2>
+<div class="book">
+<div class="mapbox rv" id="mapbox"></div>
+<form class="bform rv" id="bform">
+<h3>Book online</h3><p>Choose a day and arrival window. Emergencies: call (865) 555-0199.</p>
+<span class="lab">Service</span>
+<div class="chipset" id="bsvc"><button class="on" type="button">Plumbing</button><button type="button">Heating</button><button type="button">Cooling</button><button type="button">Water heater</button></div>
+<span class="lab">Day</span><div class="days" id="days"></div>
+<span class="lab">Arrival window</span><div class="slots" id="slots"></div>
+<div class="g2"><input class="fi" maxlength="254" placeholder="Name"/><input class="fi" maxlength="254" placeholder="Phone"/></div>
+<button class="btn btn-o" id="bgo" type="button">Confirm appointment</button>
+<div class="conf" id="conf"></div>
+</form>
+</div>
+</div></section>
+<section class="sec" id="faq" style="padding-top:0"><div class="wrap">
+<div style="text-align:center"><span class="kick rv">FAQ</span><h2 class="rv">Straight <span class="o">answers.</span></h2></div>
+<div class="faq">
+<div class="qa open"><button>Do you charge extra for nights and weekends?<i>+</i></button><div class="a"><div><p>Comfort Club members never pay overtime. For everyone else, any after-hours fee is shown upfront before we dispatch.</p></div></div></div>
+<div class="qa"><button>How fast can you get here?<i>+</i></button><div class="a"><div><p>For emergencies in our core area we aim to arrive within about an hour. Scheduled calls get a two-hour arrival window and a text when your tech is on the way.</p></div></div></div>
+<div class="qa"><button>Do you offer financing on new systems?<i>+</i></button><div class="a"><div><p>Yes. Approved customers can choose monthly payment plans on HVAC replacements and larger plumbing projects.</p></div></div></div>
+<div class="qa"><button>What brands do you service?<i>+</i></button><div class="a"><div><p>All major furnace, heat pump, A/C and water heater brands, plus most fixtures. If we can't fix it, we'll tell you who can.</p></div></div></div>
+<div class="qa"><button>Are your technicians licensed?<i>+</i></button><div class="a"><div><p>Every technician is licensed for their trade, background-checked, and trained in-house before running calls solo.</p></div></div></div>
+</div>
+</div></section>
+<section class="band"><div class="wrap"><h2>Something leaking<br/>right now?</h2><a class="btn" href="tel:8655550199">☎ Call (865) 555-0199</a></div></section>
+<footer><div class="wrap">
+<div class="fg">
+<div><a class="logo" href="#top" style="margin-bottom:16px"><svg viewbox="0 0 48 48"><path d="M24 3 L43 14 V34 L24 45 L5 34 V14Z" fill="#ff5a1f"></path><path d="M24 10 L37 17.5 V30.5 L24 38 L11 30.5 V17.5Z" fill="#0f1113"></path><path d="M18 31 V22 a6 6 0 0 1 12 0 v9" fill="none" stroke="#ffc21a" stroke-width="3.4"></path></svg><span>Ironvale<small>Plumbing &amp; Air</small></span></a><p style="max-width:340px">24/7 plumbing, heating &amp; air conditioning for Knoxville and surrounding communities.</p></div>
+<div><h5>Services</h5><a href="#services">Emergency plumbing</a><a href="#services">Heating</a><a href="#services">Air conditioning</a><a href="#services">Water heaters</a></div>
+<div><h5>Areas</h5><p>Knoxville · Farragut</p><p>Maryville · Alcoa</p><p>Oak Ridge · Powell</p><p>Halls · Karns</p></div>
+<div><h5>Contact</h5><p>(865) 555-0199</p><p>service@example.com</p><p>Placeholder address, Knoxville TN</p></div>
+</div>
+<div class="fb"><span>© 2026 Ironvale Plumbing &amp; Air · Fictional business · Demo site, sample content</span><a class="spaced" href="../index.html">Site by <b>SPACE D</b></a></div>
+<p class="pz-note">Design sample by Space D — fictitious business. Names, figures, reviews and contact details are placeholders.</p>
+</div></footer>
+<a class="btn btn-o fab" href="#area" id="fab">Book a technician →</a>
+<script src="inline-1.js"></script>
+<script src="polish.js"></script>
+<script src="inline-forms.js"></script><script src="../demo-jingle.js" data-src="assets/jingle.mp3" data-name="the Ironvale"></script>
+</body></html>

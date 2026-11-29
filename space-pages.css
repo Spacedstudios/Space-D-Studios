@@ -1,0 +1,18 @@
+/* Shared styles for the three full Space D review pages only. */
+.space-full-page .space-page-hero{position:relative;z-index:1;padding:100px 0 60px;text-align:center;overflow:hidden}
+.space-page-hero h1{font-family:var(--display);font-size:clamp(32px,4.6vw,65px);line-height:1.2;letter-spacing:-.035em;max-width:1000px;margin:24px auto;color:#edf5ff}
+.space-page-hero h1 span{background:linear-gradient(105deg,#d7edff,#76b8f0 55%,#b7b4f0);background-clip:text;-webkit-background-clip:text;color:transparent}
+.space-page-intro{max-width:740px;margin:0 auto;color:#adbed2;font-size:clamp(16px,1.7vw,20px);line-height:1.8}
+.space-orbit-line{display:flex;align-items:center;justify-content:center;gap:15px;margin:42px auto 0;width:min(440px,90%)}
+.space-orbit-line i{height:1px;flex:1;background:linear-gradient(90deg,transparent,#44759d)}.space-orbit-line i:last-child{transform:scaleX(-1)}
+.space-orbit-line span{width:11px;height:11px;border:1px solid #a7c9f2;border-radius:50%;box-shadow:0 0 24px #75b8ff77;animation:space-beacon 5s ease-in-out infinite}
+@keyframes space-beacon{50%{box-shadow:0 0 8px #75b8ff33}}
+.space-full-page .section{padding:88px 0}.space-full-page .navlinks a[aria-current=page]{color:#d8edff;text-decoration:underline;text-underline-offset:8px}
+.space-full-page .space-offer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.space-offer article{background:linear-gradient(155deg,#101e30bb,#050a13dd);border:1px solid var(--line);border-radius:12px;padding:32px}
+.space-offer article>span{font:700 12px var(--display);color:#7fb6df}.space-offer h2{font-size:25px;margin:20px 0 14px}.space-offer p{color:#a9b7c9;font-size:15px;margin-bottom:24px}
+.space-full-page .space-next{text-align:center;border-top:1px solid var(--line)}.space-next h2{margin:20px 0;font-size:clamp(30px,4vw,48px)}.space-next h2 span{color:#9fc8ee}.space-next p:not(.eyebrow){max-width:680px;margin:0 auto;color:#a8b8cb}.space-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.space-footer-links{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;margin:25px 0}.space-full-page .footer .wrap>a{display:inline-block;margin:0 12px}.space-full-page .featured-media{position:relative}.flagship-tour-link{position:relative;display:flex;width:calc(100% - 32px);margin:16px;min-height:44px}.space-review-note .wrap{max-width:900px}.space-review-note h2{font-size:30px;margin-bottom:20px}.space-review-note p{color:#a8b8cb;margin:15px 0}.space-full-page .concept-links a{min-height:44px;display:inline-flex;align-items:center}.space-full-page .cta-shimmer{position:relative;overflow:hidden;isolation:isolate}.space-full-page .tier-grid{align-items:stretch}
+@media(max-width:1000px){.space-full-page .space-page-hero{padding-top:70px}.space-full-page .space-offer-grid{grid-template-columns:1fr}.space-offer article{padding:28px}}
+@media(max-width:600px){.space-full-page .space-page-hero{padding:56px 0 32px}.space-full-page .section{padding:56px 0}.space-actions{flex-direction:column}.space-actions .button{width:100%}.space-footer-links{gap:16px}.space-full-page .eyebrow{font-size:9px;letter-spacing:.18em}.space-page-hero h1{font-size:32px}.space-review-note h2{font-size:26px}}
+@media(prefers-reduced-motion:reduce){.space-orbit-line span{animation:none}.space-full-page *, .space-full-page *::before, .space-full-page *::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}

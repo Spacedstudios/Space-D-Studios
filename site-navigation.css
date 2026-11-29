@@ -1,0 +1,62 @@
+/* Shared navigation only; page content, pricing, and business demos remain intact. */
+@font-face{font-family:Orbitron;src:url("assets/fonts/orbitron-bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:Manrope;src:url("assets/fonts/manrope-regular.ttf") format("truetype");font-weight:400 800;font-display:swap}
+
+header.site-navigation{position:relative;z-index:30;display:block;min-height:92px;color:#e9f0fb;padding:0;border-bottom:0;background:radial-gradient(90% 160% at 8% -50%,rgba(96,150,255,.2),transparent 58%),radial-gradient(70% 140% at 100% -30%,rgba(140,100,255,.14),transparent 52%),#060b16;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+html body header.nav.site-navigation,html body.cinematic-space header.site-navigation{background:radial-gradient(90% 160% at 8% -50%,rgba(96,150,255,.2),transparent 58%),radial-gradient(70% 140% at 100% -30%,rgba(140,100,255,.14),transparent 52%),#060b16;border-bottom:0;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+
+header.site-navigation:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent 0%,rgba(111,181,255,.15) 12%,#7fb6ff 50%,rgba(155,123,255,.7) 68%,rgba(111,181,255,.15) 88%,transparent 100%);box-shadow:0 0 10px rgba(120,180,255,.35);pointer-events:none}
+header.site-navigation>.wrap{max-width:1240px;width:calc(100% - 40px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:92px;padding:0}
+header.site-navigation .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;min-width:0;flex:0 1 auto;margin:0}
+header.site-navigation .brand-mark{display:flex;flex-direction:column;align-items:center;gap:2px;flex-shrink:0}
+header.site-navigation .brand img,header.site-navigation .brand img.nav-logo{display:block;height:54px;width:auto;max-width:none;object-fit:contain;mix-blend-mode:normal;filter:brightness(1.35) contrast(1.08) drop-shadow(0 0 10px rgba(120,170,255,.28))}
+header.site-navigation .brand-sub{font-family:Orbitron,"Arial Black",sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.42em;margin:0 -.42em 0 0;line-height:1;text-transform:uppercase;color:#eef3fb;white-space:nowrap}
+header.site-navigation .brand-rule{flex:0 0 1px;width:1px;height:38px;align-self:center;background:linear-gradient(180deg,transparent,rgba(170,210,255,.65),transparent);box-shadow:0 0 8px rgba(120,170,255,.3)}
+header.site-navigation .brand-tagline{display:block;min-width:0;margin:0;font-family:Manrope,system-ui,sans-serif;font-size:13px;font-weight:600;line-height:1.25;letter-spacing:.08em;color:#e7eef8;text-transform:none;white-space:nowrap}
+header.site-navigation .brand-tagline-break{display:none}
+header.site-navigation .navlinks{display:flex;align-items:center;gap:20px;font-size:12px}
+header.site-navigation .navlinks a{position:relative;color:#c7d4e6;text-decoration:none;padding:14px 0}
+header.site-navigation .navlinks a:hover,header.site-navigation .navlinks a[aria-current=page]{color:#fff}
+header.site-navigation .navlinks a:after{content:"";position:absolute;left:10%;right:10%;bottom:8px;height:1px;background:linear-gradient(90deg,transparent,#9fd0ff,transparent);box-shadow:0 0 8px rgba(140,200,255,.55);opacity:0;transform:scaleX(.6);transition:opacity .2s,transform .2s}
+header.site-navigation .navlinks a:hover:after,header.site-navigation .navlinks a[aria-current=page]:after{opacity:1;transform:scaleX(1)}
+header.site-navigation .button{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border:1px solid #b7d4f5;border-radius:5px;background:linear-gradient(180deg,#f3f8ff,#d4e5ff);color:#0b1420;font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap;box-shadow:0 0 18px rgba(120,170,255,.16),inset 0 1px 0 rgba(255,255,255,.4);transition:border-color .2s,box-shadow .2s,transform .2s}
+header.site-navigation .button:hover{border-color:#d3e7ff;box-shadow:0 0 22px rgba(120,170,255,.3),inset 0 1px 0 rgba(255,255,255,.5)}
+header.site-navigation .nav-toggle{display:none}
+header.site-navigation [hidden]{display:none!important}
+.agreement-review-note{margin:20px 0;padding:18px;border:1px solid #b69351;border-radius:8px;background:#fff5dc;color:#352b18;font:14px/1.6 sans-serif}
+.review-return-links{display:flex;flex-wrap:wrap;gap:18px;margin:22px 0;font:14px/1.5 sans-serif}
+
+@media (max-width:1200px){
+  header.site-navigation .brand{gap:12px}
+  header.site-navigation .brand img,header.site-navigation .brand img.nav-logo{height:48px}
+  header.site-navigation .navlinks{gap:16px}
+}
+
+@media (max-width:1000px){
+  header.site-navigation>.wrap{width:calc(100% - 28px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px}
+  header.site-navigation .navlinks{grid-column:1/-1;display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;padding:8px 0}
+  header.site-navigation .navlinks a{padding:12px;min-height:44px;box-sizing:border-box}
+  header.site-navigation .navlinks a:after{bottom:6px;left:12px;right:auto;width:36px}
+  header.site-navigation .wrap>.button{grid-column:1/-1;margin:0 0 14px}
+  header.site-navigation.nav-enhanced .nav-toggle{display:block;grid-column:2;grid-row:1;min-height:44px;padding:9px 14px;background:#101b2a;color:#fff;border:1px solid #7ea3ce;border-radius:4px;box-shadow:0 0 12px rgba(110,170,255,.12)}
+  header.site-navigation .brand{grid-column:1;grid-row:1;gap:10px}
+  header.site-navigation .brand img,header.site-navigation .brand img.nav-logo{height:40px;width:auto}
+  header.site-navigation .brand-sub{font-size:.58rem}
+  header.site-navigation .brand-rule{height:32px}
+  header.site-navigation .brand-tagline{font-size:12px;letter-spacing:.07em}
+}
+
+@media (max-width:480px){
+  header.site-navigation>.wrap{width:calc(100% - 24px);gap:0 8px}
+  header.site-navigation .brand{gap:8px}
+  header.site-navigation .brand img,header.site-navigation .brand img.nav-logo{height:34px;width:auto}
+  header.site-navigation .brand-sub{font-size:.56rem;letter-spacing:.32em;margin-right:-.32em}
+  header.site-navigation .brand-rule{height:28px}
+  header.site-navigation .brand-tagline{font-size:11px;font-weight:600;letter-spacing:.06em;line-height:1.3;white-space:normal}
+  header.site-navigation .brand-tagline-break{display:block}
+  header.site-navigation.nav-enhanced .nav-toggle{min-width:62px;padding:8px 10px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  header.site-navigation *{transition:none!important}
+}
