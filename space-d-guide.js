@@ -45,3 +45,34 @@ if (sdClosing && 'IntersectionObserver' in window) {
   }, {threshold: .45});
   growObserver.observe(sdClosing);
 }
+
+const sdReveal = document.querySelector('.sd-reveal');
+const sdReplay = document.querySelector('.sd-replay');
+if (sdReveal && sdReplay) {
+  const quiet = matchMedia('(prefers-reduced-motion: reduce)');
+  const seenKey = 'space-d-ship-intro-seen';
+  let introSeen = false;
+  let revealTimer;
+  try { introSeen = sessionStorage.getItem(seenKey) === '1'; } catch {}
+  const playReveal = () => {
+    if (quiet.matches || sdReveal.closest('.logo-film').classList.contains('is-playing')) return;
+    clearTimeout(revealTimer);
+    introSeen = true;
+    try { sessionStorage.setItem(seenKey, '1'); } catch {}
+    sdReveal.classList.remove('sd-running');
+    void sdReveal.offsetWidth;
+    sdReveal.classList.add('sd-running');
+    revealTimer = setTimeout(() => sdReveal.classList.remove('sd-running'), 4150);
+  };
+  sdReplay.hidden = false;
+  sdReplay.addEventListener('click', playReveal);
+  if ('IntersectionObserver' in window && !introSeen && !quiet.matches) {
+    const observer = new IntersectionObserver(entries => {
+      if (entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= .32)) {
+        observer.disconnect();
+        if (!introSeen) playReveal();
+      }
+    }, {threshold:.32});
+    observer.observe(sdReveal);
+  }
+}
