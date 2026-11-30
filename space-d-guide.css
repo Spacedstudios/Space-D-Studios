@@ -138,3 +138,64 @@ body.home{
   filter:url(#sd-blue-titanium);
 }
 .home .hero .hero-lede strong{color:#d8ecff}
+
+/* One continuous sky: the original mark is a transparent PNG, not a framed photo. */
+.home .hero .logo-film{background:none}
+.home .hero .logo-film .logo-hold{
+  -webkit-mask-image:none;mask-image:none;mix-blend-mode:normal;
+  inset:9% 7%;width:86%;height:82%;object-fit:contain;
+}
+.home .hero .logo-film video{
+  mix-blend-mode:screen;
+  -webkit-mask-image:radial-gradient(ellipse 70% 66% at center,#000 46%,transparent 84%);
+  mask-image:radial-gradient(ellipse 70% 66% at center,#000 46%,transparent 84%);
+}
+.home .portfolio-dropdown{position:relative;color:var(--mist);font-weight:600}
+.home .portfolio-dropdown summary{
+  display:flex;align-items:center;gap:.4rem;cursor:pointer;min-height:34px;
+  list-style:none;font-size:.95rem;
+}
+.home .portfolio-dropdown summary::-webkit-details-marker{display:none}
+.home .portfolio-dropdown summary::after{
+  content:"";width:.42rem;height:.42rem;border-right:1.5px solid currentColor;
+  border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin-top:-.2rem;
+}
+.home .portfolio-dropdown[open] summary,.home .portfolio-dropdown summary:hover{color:var(--chrome)}
+.home .portfolio-dropdown summary:focus-visible{outline:2px solid var(--ion);outline-offset:3px}
+.home .portfolio-trades{
+  position:absolute;top:calc(100% + .65rem);left:-1rem;z-index:33;
+  width:min(19rem,calc(100vw - 2rem));max-height:min(24rem,55dvh);overflow-y:auto;
+  padding:.5rem;background:#0e1a2df7;border:1px solid #668dab;border-radius:12px;
+  box-shadow:0 18px 40px #010614d9;
+}
+.home .portfolio-trades a{
+  display:block;min-height:44px;padding:.58rem .65rem;border-radius:6px;
+  color:#dfedff;text-decoration:none;border-bottom:0;
+}
+.home .portfolio-trades a:hover{background:#1e3650;color:#fff}
+.home .portfolio-more{margin:1.25rem 0 0}
+.home #closing-title .sd-grow{
+  display:inline-block;transform-origin:50% 78%;color:#b8ecfd;
+}
+.home #closing-title.sd-grow-on .sd-grow{animation:sd-grow-pop 1.05s cubic-bezier(.2,.75,.25,1) both}
+@keyframes sd-grow-pop{
+  0%{transform:scale(1);text-shadow:none}
+  26%{transform:scale(1.11)}
+  48%{transform:scale(1.26)}
+  63%{transform:scale(1.39);text-shadow:0 0 20px #9be3ff90}
+  77%{transform:scale(1.1)}
+  100%{transform:scale(1.16);text-shadow:0 0 9px #9be3ff3a}
+}
+@media(max-width:1000px){
+  .home .portfolio-dropdown{padding:4px 4px 6px;border-bottom:1px solid var(--line)}
+  .home .portfolio-dropdown summary{min-height:40px;font-size:1.05rem}
+  .home .portfolio-trades{position:static;width:100%;max-height:min(15rem,33dvh);box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .home #closing-title.sd-grow-on .sd-grow{animation:none}
+}
+@media(min-width:1001px){.home #work .concept-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Use browser-native color transforms on the existing blue/violet art. */
+.home .hero .logo-film img,.home .hero .logo-film video,.home .nav .nav-logo,.home .footer-logo{
+  filter:hue-rotate(-23deg) saturate(.86);
+}
