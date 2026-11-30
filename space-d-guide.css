@@ -25,7 +25,7 @@ body.home{
     repeating-linear-gradient(178deg,#cbdff605 0 1px,transparent 1px 4px),
     linear-gradient(155deg,#0d1a2a,#111f31 27%,#070f1e 58%,#050b15 90%);
 }
-.home .hero .kicker{color:#b8e8ff}
+.home .hero .kicker{color:#9bf9e5}
 .home .hero h1{
   background:linear-gradient(180deg,#fff 14%,#dae8f2 40%,#abbfd1 76%,#e5f1f8 100%);
   color:transparent;background-clip:text;-webkit-background-clip:text;
