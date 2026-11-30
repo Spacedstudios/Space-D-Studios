@@ -139,17 +139,6 @@ body.home{
 }
 .home .hero .hero-lede strong{color:#d8ecff}
 
-/* One continuous sky: the original mark is a transparent PNG, not a framed photo. */
-.home .hero .logo-film{background:none}
-.home .hero .logo-film .logo-hold{
-  -webkit-mask-image:none;mask-image:none;mix-blend-mode:normal;
-  inset:9% 7%;width:86%;height:82%;object-fit:contain;
-}
-.home .hero .logo-film video{
-  mix-blend-mode:screen;
-  -webkit-mask-image:radial-gradient(ellipse 70% 66% at center,#000 46%,transparent 84%);
-  mask-image:radial-gradient(ellipse 70% 66% at center,#000 46%,transparent 84%);
-}
 .home .portfolio-dropdown{position:relative;color:var(--mist);font-weight:600}
 .home .portfolio-dropdown summary{
   display:flex;align-items:center;gap:.4rem;cursor:pointer;min-height:34px;
@@ -194,87 +183,5 @@ body.home{
 @media(prefers-reduced-motion:reduce){
   .home #closing-title.sd-grow-on .sd-grow{animation:none}
 }
+
 @media(min-width:1001px){.home #work .concept-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-/* Use browser-native color transforms on the existing blue/violet art. */
-.home .hero .logo-film img,.home .hero .logo-film video,.home .nav .nav-logo,.home .footer-logo{
-  filter:hue-rotate(-23deg) saturate(.86);
-}
-
-/* The ship arrives in the logo stage; the page itself is usable throughout. */
-.home .sd-reveal{
-  position:absolute;inset:0;z-index:2;display:grid;place-items:center;
-  pointer-events:none;visibility:hidden;opacity:0;
-}
-.home .sd-reveal.sd-running{visibility:visible;animation:sd-reveal-fade 4.1s linear both}
-.home .sd-projector{
-  position:relative;width:min(68%,34rem);height:88%;isolation:isolate;
-  perspective:720px;
-}
-.home .sd-intro-ship{
-  width:clamp(7rem,23vw,17rem);display:block;margin:auto;position:relative;z-index:2;
-  transform-origin:50% 55%;filter:drop-shadow(0 5px 11px #04172dd9);
-}
-.home .sd-running .sd-intro-ship{animation:sd-ship-arrive 4.1s cubic-bezier(.2,.68,.25,1) both}
-.home .sd-holo{
-  position:absolute;inset:28% 0 6%;display:grid;place-items:center;text-align:center;
-  color:#dcf8ff;isolation:isolate;
-}
-.home .sd-beam{
-  position:absolute;inset:0 -7%;z-index:-1;clip-path:polygon(47% 0,53% 0,100% 98%,0 98%);
-  transform-origin:50% 0;opacity:0;
-  background:repeating-linear-gradient(0deg,#d1effa0b 0 2px,transparent 2px 6px),linear-gradient(180deg,#bcecffd5,#60b9ff69 55%,#06203400);
-  mask-image:linear-gradient(#000 58%,transparent);
-}
-.home .sd-running .sd-beam{animation:sd-beam-cast 4.1s ease-out both}
-.home .sd-hologram{
-  max-width:28ch;margin-top:1.3rem;font:700 clamp(.96rem,2.6vw,2rem)/1.2 var(--display);
-  text-wrap:balance;text-shadow:0 0 15px #78e7ff,0 2px 9px #01101e;
-  padding:.55rem .75rem;border:1px solid #87eaff87;border-radius:6px;
-  background:#071728bc;opacity:0;
-}
-.home .sd-running .sd-hologram{animation:sd-holo-lock 4.1s ease-out both}
-.home .sd-replay{
-  position:absolute;z-index:3;bottom:7%;left:7%;min-height:44px;padding:.4rem .65rem;
-  font:700 .75rem/1 var(--body);color:#d7edff;background:#0d1c2ee8;border:1px solid #789ab7;
-  border-radius:999px;cursor:pointer;
-}
-.home .logo-film .film-control{z-index:3}
-@keyframes sd-reveal-fade{0%,96%,100%{opacity:0}7%,88%{opacity:1}}
-@keyframes sd-ship-arrive{
-  0%{opacity:.2;transform:translate3d(-65%,-34%,-600px) scale(.12) rotate(-14deg)}
-  19%{opacity:.96}
-  38%,78%{opacity:1;transform:translate3d(0,6%,0) scale(1) rotate(0)}
-  100%{opacity:0;transform:translate3d(66%,-45%,-520px) scale(.17) rotate(12deg)}
-}
-@keyframes sd-beam-cast{
-  0%,38%{opacity:0;transform:scaleX(.1)}
-  50%,76%{opacity:.9;transform:scaleX(1)}
-  89%,100%{opacity:0;transform:scaleX(.7)}
-}
-@keyframes sd-holo-lock{
-  0%,46%{opacity:0;transform:translateY(-12px) scale(.91)}
-  53%,80%{opacity:1;transform:translateY(0) scale(1)}
-  91%,100%{opacity:0;transform:translateY(5px) scale(.99)}
-}
-@media(max-width:700px){
-  .home .sd-projector{width:78%;height:96%}
-  .home .sd-holo{inset:30% 0 9%}
-  .home .sd-replay{left:5%;bottom:5%}
-}
-@media(prefers-reduced-motion:reduce){
-  .home .sd-reveal,.home .sd-replay{display:none!important}
-}
-
-/* Blend only the outer sky of the full original poster. Leave the complete mark intact. */
-body.home{isolation:isolate}
-.home .sd-cosmos{z-index:-1}
-.home #main{z-index:auto}
-.home .hero .logo-film .logo-hold,.home .hero .logo-film video{
-  position:absolute;inset:0;width:100%;height:100%;object-fit:contain;mix-blend-mode:screen;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 94%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 13%,#000 88%,transparent 100%);
-  -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(90deg,transparent 0%,#000 8%,#000 94%,transparent 100%),linear-gradient(180deg,transparent 0%,#000 13%,#000 88%,transparent 100%);
-  mask-composite:intersect;
-}
-
-@media(max-width:700px){.home .sd-replay{bottom:-.6rem}}
