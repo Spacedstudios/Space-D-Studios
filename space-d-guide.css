@@ -1,0 +1,13 @@
+.guide-wrap{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(.85rem,env(safe-area-inset-bottom));z-index:31;display:grid;justify-items:end;gap:.65rem;max-width:calc(100vw - 2rem)}.guide{width:min(22rem,calc(100vw - 2rem));padding:1rem;border-radius:1.15rem;border:1px solid #727bc7;background:#141932;box-shadow:0 16px 65px #000c;max-height:calc(100dvh - 6rem);overflow:auto;animation:arrival .22s ease-out}.guide[hidden]{display:none}@keyframes arrival{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.guide-top{display:flex;align-items:center;gap:.65rem}.avatar{width:3.35rem;flex:none}.art svg{display:block;width:100%;height:auto}.guide-top h2{font-size:1.3rem;line-height:1.2;margin:0}.guide-top .eyebrow{margin:0;font-size:.7rem}.guide>p{margin:.65rem 0;color:var(--muted)}.dismiss{margin-left:auto;align-self:start;background:#222747;border:1px solid #52588a;border-radius:50%;width:2.75rem;height:2.75rem;font-size:1.5rem;flex:none}.guide nav{display:grid;gap:.45rem}.guide nav a{display:grid;padding:.54rem .75rem;text-decoration:none;background:#242c51;border:1px solid #4b548c;border-radius:.7rem}.guide nav a:hover{background:#323d6f}.guide nav a span{color:#d1d5f1;font-size:.875rem}.launch{display:flex;align-items:center;gap:.55rem;padding:.3rem .8rem .3rem .35rem;background:#272d51;border:1px solid #888ed7;border-radius:999px;min-height:2.75rem;box-shadow:0 8px 28px #0008}.launch .art{width:2.15rem}.guide-wrap{--aqua:#9df6e6;--muted:#c2c5dc;color:#f6f6ff;font:1rem/1.6 system-ui,sans-serif}.guide-wrap .eyebrow{color:var(--aqua);font-size:.75rem;letter-spacing:.14em;font-weight:800}.guide-wrap button{font:inherit;color:inherit;cursor:pointer}.guide-wrap nav a{color:inherit}.guide-wrap :focus-visible{outline:3px solid #a5feed;outline-offset:3px}@media(prefers-reduced-motion:reduce){.guide-wrap .guide{animation:none}}
+/* Mars-inspired home hero and guide; keep existing styles scoped. */
+.hero .kicker{color:#9bf9e5;letter-spacing:.12em}
+.hero .hero-lede{max-width:47ch}
+.hero .hero-actions{margin-top:1.35rem}
+.hero .logo-film{margin-top:.2rem}
+.guide-wrap .guide{border-color:#76cebc;background:linear-gradient(150deg,#181c35,#10182a 60%);box-shadow:0 18px 62px #000c,0 0 34px #58d8c42c}
+.guide-wrap .launch{background:#142d36;border-color:#76cebc}
+.guide-wrap .launch:hover{background:#20434c}
+.guide-wrap .guide>p{line-height:1.42}
+.guide-wrap .guide nav a{min-height:46px}
+#work,#packages,#google{scroll-margin-top:6rem}
+@media(max-width:700px){.hero h1{font-size:clamp(2rem,9vw,3.5rem)}.hero .hero-actions{margin-top:1rem}.hero .logo-film{margin-top:.4rem;margin-bottom:1rem}.guide-wrap .guide{max-height:min(27rem,calc(100dvh - 6rem))}}
